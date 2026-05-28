@@ -1,8 +1,8 @@
-# Freshers Users Microservice
-Spring Boot microservice for user management as part of a full-stack enterprise application.
+# Freshers Frontend
+React frontend for the Freshers enterprise application.
 
 ## Tech Stack
-Java · Spring Boot · REST APIs · Maven · Microservices
+React · JavaScript · HTML · CSS · Bootstrap
 
 ## Related
-Frontend: github.com/HajaraAhmad/freshers-frontend
+Backend: github.com/HajaraAhmad/freshers-users-ms
